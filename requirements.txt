@@ -1,0 +1,29 @@
+# Python core
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+
+# Image processing
+Pillow
+opencv-python-headless
+
+# Spectral / remote sensing (add/remove as needed)
+# spectral
+# rasterio
+
+# Jupyter
+jupyter
+ipykernel
+
+# Configuration
+PyYAML
+
+# Utilities
+tqdm
+joblib
+
+# Testing
+pytest

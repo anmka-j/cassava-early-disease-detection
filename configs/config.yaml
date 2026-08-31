@@ -1,0 +1,38 @@
+# ============================================================
+# Cassava Early Disease Detection — Project Configuration
+# ============================================================
+# Edit paths to match your local environment.
+# Do NOT commit any actual data paths that contain sensitive info.
+
+project:
+  name: "cassava-early-disease-detection"
+  seed: 42
+
+# ----- Data paths (relative to repo root OR absolute) -------
+data:
+  # Point raw_dir to wherever your local dataset lives.
+  # This path is intentionally NOT under the repo.
+  raw_dir: "D:/Cassava Research/Cassava_Cleaned"
+  processed_dir: "data/processed"
+  features_dir: "data/features"
+
+# ----- Output paths -----------------------------------------
+outputs:
+  figures_dir: "outputs/figures"
+  reports_dir: "outputs/reports"
+
+# ----- Preprocessing (to be filled in later) ----------------
+preprocessing:
+  image_size: [224, 224]   # placeholder
+  normalize: true
+
+# ----- Feature extraction (to be filled in later) -----------
+features:
+  method: null  # e.g. "hog", "cnn", "spectral_indices"
+
+# ----- Model / training (to be filled in later) -------------
+model:
+  type: null    # e.g. "random_forest", "svm", "resnet"
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
