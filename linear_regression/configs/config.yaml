@@ -1,0 +1,54 @@
+# ==============================================================================
+# Cassava Early Disease Detection - Linear Regression Baseline Configuration
+# ==============================================================================
+
+model:
+  name: "multimodal_logistic_regression"
+  version: "tier_1_baseline"
+  classifier: "LogisticRegression"
+  hyperparameters:
+    C: 1.0
+    penalty: "l2"
+    solver: "lbfgs"
+    max_iter: 300
+    random_state: 42
+    multi_class: "multinomial"
+
+features:
+  spectral:
+    sensors: ["blue", "green"]
+    channels_per_sensor: 3648
+    concatenated_raw_channels: 7296
+    normalization: "snv"
+    snv_ddof: 0
+    reduction: "pls_da"
+    pls_components: 20
+    pls_scale: true
+  image:
+    target_size: [384, 384]
+    preprocessing: "aspect_preserving_letterbox"
+    pad_color: [0, 0, 0]
+    num_features: 56
+    feature_families:
+      - "color_moments_rgb_hsv_lab"
+      - "color_histograms"
+      - "sobel_gradient_magnitude_percentiles"
+    scaler: "StandardScaler"
+  fusion:
+    method: "early_concatenation"
+    spectral_features: 20
+    image_features: 56
+    total_dimensions: 76
+
+cross_validation:
+  strategy: "StratifiedGroupKFold"
+  n_splits: 5
+  group_column: "plant_group"  # 60 physical plants
+  random_state: 42
+  inconclusive_exclusion: [5610, 5611, 5612]  # Plant 7 samples excluded from train loss
+
+paths:
+  shared_data_dir: "../../data/processed"
+  raw_dir: "D:/Cassava Research/Cassava_Cleaned"
+  models_dir: "../models"
+  results_dir: "../results"

@@ -1,0 +1,4 @@
+class_id,class_name,support,precision_mean,precision_pop_std,precision_sample_std,recall_mean,recall_pop_std,recall_sample_std,specificity_mean,specificity_pop_std,specificity_sample_std,f1_mean,f1_pop_std,f1_sample_std,aggregate_oof_precision,aggregate_oof_recall,aggregate_oof_specificity,aggregate_oof_f1
+1,HLT,3612,0.899396,0.023081,0.025805,0.903409,0.012339,0.013796,0.90982,0.023253,0.025998,0.901229,0.014015,0.015669,0.898678,0.903654,0.909649,0.90116
+2,CBSD,1939,0.799948,0.011531,0.012892,0.809177,0.034485,0.038555,0.931616,0.006253,0.006991,0.80409,0.017484,0.019548,0.799898,0.808149,0.931779,0.804002
+3,CMD,2134,0.740994,0.034237,0.038278,0.727273,0.034318,0.038369,0.902701,0.009285,0.010381,0.734024,0.033767,0.037753,0.74212,0.72821,0.90272,0.735099

@@ -1,0 +1,39 @@
+{
+  "fold_1indexed": 3,
+  "train_fit_rows": 6131,
+  "val_rows": 1551,
+  "inconclusive_in_val": 0,
+  "accuracy": 0.8336557059961315,
+  "macro_f1": 0.8159469071470692,
+  "early_stage_macro_f1": 0.7850224683356418,
+  "early_stage_accuracy": 0.837228714524207,
+  "trainable_val_accuracy": 0.8336557059961315,
+  "trainable_val_macro_f1": 0.8159469071470692,
+  "class_1_f1": 0.9032697547683923,
+  "class_1_precision": 0.9032697547683923,
+  "class_1_recall": 0.9032697547683923,
+  "class_2_f1": 0.809102402022756,
+  "class_2_precision": 0.8040201005025126,
+  "class_2_recall": 0.8142493638676844,
+  "class_3_f1": 0.7354685646500593,
+  "class_3_precision": 0.7398568019093079,
+  "class_3_recall": 0.7311320754716981,
+  "confusion_matrix": [
+    [
+      663,
+      14,
+      57
+    ],
+    [
+      21,
+      320,
+      52
+    ],
+    [
+      50,
+      64,
+      310
+    ]
+  ],
+  "fit_time_seconds": 0.491
+}

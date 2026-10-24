@@ -1,0 +1,68 @@
+{
+  "definition": "class == 1 OR (class in [2, 3] AND expert_score == 1.0)",
+  "total_early_observations": 6281,
+  "class_breakdown": {
+    "HLT": 3612,
+    "CBSD_asymptomatic": 1102,
+    "CMD_asymptomatic": 1567
+  },
+  "per_fold": [
+    {
+      "fold": 1,
+      "early_samples": 1316,
+      "early_stage_accuracy": 0.806231,
+      "early_stage_macro_f1": 0.765612
+    },
+    {
+      "fold": 2,
+      "early_samples": 1162,
+      "early_stage_accuracy": 0.826162,
+      "early_stage_macro_f1": 0.78125
+    },
+    {
+      "fold": 3,
+      "early_samples": 1198,
+      "early_stage_accuracy": 0.837229,
+      "early_stage_macro_f1": 0.785022
+    },
+    {
+      "fold": 4,
+      "early_samples": 1251,
+      "early_stage_accuracy": 0.843325,
+      "early_stage_macro_f1": 0.801322
+    },
+    {
+      "fold": 5,
+      "early_samples": 1354,
+      "early_stage_accuracy": 0.853028,
+      "early_stage_macro_f1": 0.821406
+    }
+  ],
+  "overall_summary": {
+    "accuracy_mean": 0.833195,
+    "accuracy_pop_std": 0.016055,
+    "accuracy_sample_std": 0.01795,
+    "macro_f1_mean": 0.790922,
+    "macro_f1_pop_std": 0.019007,
+    "macro_f1_sample_std": 0.021251,
+    "pooled_oof_accuracy": 0.833307,
+    "pooled_oof_macro_f1": 0.791723,
+    "aggregate_confusion_matrix": [
+      [
+        3264,
+        87,
+        261
+      ],
+      [
+        55,
+        836,
+        211
+      ],
+      [
+        222,
+        211,
+        1134
+      ]
+    ]
+  }
+}

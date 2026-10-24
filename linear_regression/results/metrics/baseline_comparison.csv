@@ -1,0 +1,4 @@
+model_branch,evaluation_scheme,input_dimension,accuracy_mean,accuracy_pop_std,accuracy_sample_std,overall_macro_f1_mean,overall_macro_f1_pop_std,overall_macro_f1_sample_std,early_stage_macro_f1_mean,early_stage_macro_f1_pop_std,early_stage_macro_f1_sample_std,historical_reference_f1
+Spectral-Only (PLS-DA 20 + LR),Current Frozen 5-Fold Plant-Grouped CV,20,0.8317,0.0189,0.0211,0.8141,0.0214,0.0239,0.7942,0.0215,0.024,0.8117 +/- 0.0073
+Image-Only (56 Handcrafted + LR),Current Frozen 5-Fold Plant-Grouped CV,56,0.5135,0.0083,0.0093,0.4419,0.0136,0.0152,0.4169,0.0202,0.0226,0.4387 +/- 0.0103
+Multimodal Fusion (76-D + LR),Current Frozen 5-Fold Plant-Grouped CV,76,0.8307,0.0187,0.0209,0.8131,0.021,0.0234,0.7909,0.019,0.0213,0.8160 +/- 0.0062

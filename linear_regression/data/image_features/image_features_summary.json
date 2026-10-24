@@ -1,0 +1,67 @@
+[
+  {
+    "fold_1indexed": 1,
+    "total_train_rows": 6144,
+    "trainable_scaler_rows": 6141,
+    "excluded_inconclusive_rows": 3,
+    "val_rows": 1541,
+    "n_features": 56,
+    "train_mean_max_abs_err": 2.659399797266815e-06,
+    "train_std_max_abs_err": 6.794929504394531e-06,
+    "val_mean_abs_max": 0.06866271048784256,
+    "val_std_min": 0.9047158360481262,
+    "val_std_max": 1.1133480072021484
+  },
+  {
+    "fold_1indexed": 2,
+    "total_train_rows": 6221,
+    "trainable_scaler_rows": 6218,
+    "excluded_inconclusive_rows": 3,
+    "val_rows": 1464,
+    "n_features": 56,
+    "train_mean_max_abs_err": 9.89472596302221e-07,
+    "train_std_max_abs_err": 8.52346420288086e-06,
+    "val_mean_abs_max": 0.16678977012634277,
+    "val_std_min": 0.7730048894882202,
+    "val_std_max": 1.0805150270462036
+  },
+  {
+    "fold_1indexed": 3,
+    "total_train_rows": 6134,
+    "trainable_scaler_rows": 6131,
+    "excluded_inconclusive_rows": 3,
+    "val_rows": 1551,
+    "n_features": 56,
+    "train_mean_max_abs_err": 8.609910651102837e-07,
+    "train_std_max_abs_err": 8.344650268554688e-06,
+    "val_mean_abs_max": 0.13480199873447418,
+    "val_std_min": 0.9335060715675354,
+    "val_std_max": 1.1968642473220825
+  },
+  {
+    "fold_1indexed": 4,
+    "total_train_rows": 6125,
+    "trainable_scaler_rows": 6125,
+    "excluded_inconclusive_rows": 0,
+    "val_rows": 1560,
+    "n_features": 56,
+    "train_mean_max_abs_err": 1.068086021405179e-06,
+    "train_std_max_abs_err": 7.867813110351562e-06,
+    "val_mean_abs_max": 0.10982754081487656,
+    "val_std_min": 0.7931200265884399,
+    "val_std_max": 1.0714209079742432
+  },
+  {
+    "fold_1indexed": 5,
+    "total_train_rows": 6116,
+    "trainable_scaler_rows": 6113,
+    "excluded_inconclusive_rows": 3,
+    "val_rows": 1569,
+    "n_features": 56,
+    "train_mean_max_abs_err": 1.0623823527566856e-06,
+    "train_std_max_abs_err": 1.0013580322265625e-05,
+    "val_mean_abs_max": 0.1036490723490715,
+    "val_std_min": 0.9362785220146179,
+    "val_std_max": 1.17754065990448
+  }
+]

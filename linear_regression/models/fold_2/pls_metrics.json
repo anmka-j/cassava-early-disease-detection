@@ -1,0 +1,19 @@
+{
+  "fold": 1,
+  "fold_1indexed": 2,
+  "n_components": 20,
+  "scale": true,
+  "train_total_rows": 6221,
+  "train_fit_rows": 6218,
+  "excluded_inconclusive_rows": 3,
+  "val_rows": 1464,
+  "val_trainable_rows": 1464,
+  "early_stage_val_rows": 1162,
+  "accuracy": 0.8381147540983607,
+  "macro_f1": 0.8220300784009383,
+  "accuracy_trainable_val": 0.8381147540983607,
+  "macro_f1_trainable_val": 0.8220300784009383,
+  "early_stage_macro_f1": 0.7940532408617514,
+  "early_stage_accuracy": 0.8356282271944923,
+  "fit_time_seconds": 12.06
+}

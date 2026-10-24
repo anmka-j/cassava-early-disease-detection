@@ -1,0 +1,49 @@
+{
+  "n_folds": 5,
+  "total_dataset_observations": 7685,
+  "total_trainable_observations": 7682,
+  "total_inconclusive_observations": 3,
+  "fused_dimensions": 76,
+  "spectral_dimensions": 20,
+  "image_dimensions": 56,
+  "accuracy_mean": 0.8307427276004764,
+  "accuracy_std": 0.018705596597987696,
+  "macro_f1_mean": 0.8131143815247821,
+  "macro_f1_std": 0.020959635797087393,
+  "early_stage_macro_f1_mean": 0.7909223483879393,
+  "early_stage_macro_f1_std": 0.019007425063720797,
+  "per_class_summary": {
+    "HLT": {
+      "f1_mean": 0.9012290507992737,
+      "precision_mean": 0.8993960322201053,
+      "recall_mean": 0.9034090612678923
+    },
+    "CBSD": {
+      "f1_mean": 0.8040900270490724,
+      "precision_mean": 0.7999477118309134,
+      "recall_mean": 0.8091770389221906
+    },
+    "CMD": {
+      "f1_mean": 0.7340240667260002,
+      "precision_mean": 0.7409944451744476,
+      "recall_mean": 0.7272730550190909
+    }
+  },
+  "baseline_comparison": {
+    "Spectral_Only_PLS20_LR": {
+      "accuracy": "0.8317 +/- 0.0189",
+      "macro_f1": "0.8141 +/- 0.0214",
+      "early_macro_f1": "0.7942 +/- 0.0215"
+    },
+    "Image_Only_56_LR": {
+      "accuracy": "0.5135 +/- 0.0083",
+      "macro_f1": "0.4419 +/- 0.0136",
+      "early_macro_f1": "0.4169 +/- 0.0202"
+    },
+    "Multimodal_76_LR": {
+      "accuracy": "0.8307 +/- 0.0187",
+      "macro_f1": "0.8131 +/- 0.0210",
+      "early_macro_f1": "0.7909 +/- 0.0190"
+    }
+  }
+}
